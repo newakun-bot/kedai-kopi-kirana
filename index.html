@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coffee Kirana — Satu kopi, satu resep</title>
+  <meta name="description" content="Es Kopi Susu racikan Coffee Kirana: kopi pekat dengan manis lembut susu kental manis, diseduh dingin dalam satu takaran yang pas. Lihat lokasi di Labuhanbatu Utara dan pesan lewat WhatsApp.">
+  <meta name="theme-color" content="#193624">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Coffee Kirana — Satu kopi, satu resep">
+  <meta property="og:description" content="Satu kopi unggulan dari Coffee Kirana. Lihat lokasi dan jam buka, lalu pesan lewat WhatsApp.">
+  <meta property="og:locale" content="id_ID">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/hero-kopi-new.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!--
+    DRAF DESAIN v4 — satu kopi unggulan.
+    Nomor WhatsApp: 083187580528 -> wa.me/6283187580528 (PRD §6).
+    Alamat & koordinat sudah sesuai data pemilik. Jam buka, harga, dan ukuran masih
+    menunggu konfirmasi pemilik. Gambar kopi berasal dari aset pemilik
+    (HeroKopiNew.jpeg & hero-kopi.jpeg) yang dipotong latar hitamnya ke WebP transparan.
+    Logo memakai potongan assets/Logo.jpeg; final: SVG dari desainer.
+  -->
+
+  <!-- SEO lokal: data yang sudah dikonfirmasi. openingHoursSpecification ditambahkan setelah jam buka diterima. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Coffee Kirana",
+    "slogan": "Satu kopi, satu resep",
+    "telephone": "+6283187580528",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Laundry Teh Indah, Dusun II Pasar Panigoran",
+      "addressLocality": "Desa Pulo Jantan, Kecamatan Na IX - X",
+      "addressRegion": "Kabupaten Labuhanbatu Utara, Sumatera Utara",
+      "addressCountry": "ID"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 2.2851116278012324,
+      "longitude": 99.76987464715509
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=2.2851116278012324,99.76987464715509",
+    "sameAs": [
+      "https://www.instagram.com/muhanmad_albi23?gwpx=bmF6aWozMnh2cTQx"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#konten">Lewati ke konten</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#atas" aria-label="Coffee Kirana, kembali ke atas">
+        <img class="brand__emblem" src="assets/logo-emblem.jpg" width="262" height="320" alt="">
+        <img class="brand__wordmark" src="assets/logo-wordmark.jpg" width="600" height="77" alt="Coffee Kirana">
+      </a>
+
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="#kopi">Kopi</a>
+        <a href="#lokasi">Lokasi</a>
+      </nav>
+
+      <a class="btn btn--primary btn--compact"
+         href="https://wa.me/6283187580528?text=Halo%20Coffee%20Kirana%2C%20saya%20mau%20pesan.%20Jumlah%3A%20">Pesan</a>
+    </div>
+  </header>
+
+  <main id="konten">
+    <!-- Hero depan: pernyataan merek + gambar kopi utama (HeroKopiNew). -->
+    <section class="hero" id="atas" aria-labelledby="hero-judul">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <div class="hero__meta">
+            <!-- Ornamen daun kopi: hanya di hero (PRD §7). -->
+            <svg class="hero__leaf" viewBox="0 0 92 56" width="92" height="56" aria-hidden="true" focusable="false">
+              <path d="M6 50 C26 40 48 30 86 10" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M28 39 C25 28 32 18 46 14 C47 27 40 37 28 39 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M31 36 C34 30 38 25 42 21" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+              <path d="M44 31 C43 20 52 11 66 9 C66 21 58 30 44 31 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M48 27 C52 22 57 18 61 15" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+              <path d="M62 22 C62 14 69 8 79 7 C78 16 72 21 62 22 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+            <p class="eyebrow">Satu kopi, satu resep</p>
+            <svg class="hero__spark" viewBox="0 0 24 24" width="44" height="44" aria-hidden="true" focusable="false">
+              <path d="M12 0.8 L14.4 9.6 L23.2 12 L14.4 14.4 L12 23.2 L9.6 14.4 L0.8 12 L9.6 9.6 Z" fill="none" stroke="currentColor" stroke-width="1"/>
+            </svg>
+          </div>
+
+          <h1 id="hero-judul">Lagi butuh <em>fokus</em> atau cuma mau ngobrol santai?</h1>
+
+          <div class="hero__bottom">
+            <p class="hero__lead">Coffee Kirana siap nemenin dari tegukan pertama.</p>
+
+            <div class="hero__actions">
+              <a class="btn btn--primary btn--large"
+                 href="https://wa.me/6283187580528?text=Halo%20Coffee%20Kirana%2C%20saya%20mau%20pesan.%20Jumlah%3A%20">
+                Pesan via WhatsApp
+                <svg class="btn__arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path d="M2.5 8h10M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="btn btn--ghost btn--large" href="#kopi">Lihat kopi kami</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__arch" aria-hidden="true"></div>
+          <!-- HeroKopiNew.jpeg (1200×1600): latar hitam dipotong ke WebP transparan 800×851. -->
+          <img class="hero__cup" src="assets/hero-kopi-new.webp" width="800" height="851"
+               alt="Dua gelas es kopi susu Coffee Kirana dengan es batu dan biji kopi" decoding="async" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero kopi (latar hijau): satu produk, gambar kopi, kartu detail sajian. -->
+    <section class="kopi" id="kopi" aria-labelledby="kopi-judul">
+      <div class="wrap kopi__stage">
+        <div class="kopi__copy">
+          <p class="eyebrow">Satu-satunya menu</p>
+          <h2 id="kopi-judul">Es Kopi Susu</h2>
+          <p class="kopi__desc">Racikan kopi pekat dengan manis lembut susu kental manis, diseduh dingin dalam satu takaran yang pas.</p>
+
+          <p class="kopi__price">
+            <span class="kopi__price-label">Harga</span>
+            <span class="kopi__price-value">Rp 22.000</span>
+          </p>
+
+          <!-- Harga masih contoh untuk tinjauan desain. -->
+          <a class="btn btn--gold btn--large"
+             href="https://wa.me/6283187580528?text=Halo%20Coffee%20Kirana%2C%20saya%20mau%20pesan%20Es%20Kopi%20Susu.%20Jumlah%3A%20">
+            Pesan Es Kopi Susu
+            <svg class="btn__arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+              <path d="M2.5 8h10M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="kopi__visual">
+          <div class="kopi__ring" aria-hidden="true"></div>
+          <!-- hero-kopi.jpeg (1200×1600): dipotong latarnya ke WebP transparan 720×1174. -->
+          <img class="kopi__cup" src="assets/hero-kopi.webp" width="720" height="1174"
+               alt="Es kopi susu Coffee Kirana disajikan dingin dalam gelas tinggi" loading="lazy" decoding="async">
+          <div class="kopi__badge" aria-hidden="true">
+            <svg viewBox="0 0 120 120" width="112" height="112" focusable="false">
+              <defs>
+                <path id="badge-lingkaran" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/>
+              </defs>
+              <circle cx="60" cy="60" r="55" fill="none" stroke="currentColor" stroke-opacity=".45" stroke-width="1"/>
+              <text fill="currentColor" font-family="'Source Sans 3', sans-serif" font-size="10.5" font-weight="700" letter-spacing="2.4">
+                <textPath href="#badge-lingkaran">SATU RESEP · DISEDUH SEGAR ·</textPath>
+              </text>
+              <path d="M60 51.5 L62.8 57.2 L68.5 60 L62.8 62.8 L60 68.5 L57.2 62.8 L51.5 60 L57.2 57.2 Z" fill="currentColor"/>
+            </svg>
+          </div>
+        </div>
+
+        <aside class="spec" aria-labelledby="spec-judul">
+          <h3 id="spec-judul">Detail sajian</h3>
+          <dl>
+            <div class="spec-row">
+              <dt>Suhu</dt>
+              <dd>Dingin</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Isi</dt>
+              <dd>Espresso pilihan &amp; racikan susu kental manis khas Kirana</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Ukuran</dt>
+              <dd>Cup 12 oz (350 ml)</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Harga</dt>
+              <dd>Rp 18.000</dd>
+            </div>
+          </dl>
+          <p class="kopi__kicker">Satu kopi, satu resep.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Filosofi & proses: membangun alasan kenapa cukup satu menu. -->
+    <section class="jeda" id="cerita" aria-labelledby="jeda-judul">
+      <div class="wrap jeda__grid">
+        <div class="jeda__intro">
+          <p class="eyebrow">Filosofi kami</p>
+          <blockquote class="jeda__quote">
+            <p id="jeda-judul">Tak perlu banyak pilihan untuk secangkir kopi yang tepat. Cukup <em>satu resep</em> yang kami jaga rasanya setiap hari.</p>
+          </blockquote>
+        </div>
+
+        <div class="jeda__details">
+          <div class="jeda__item">
+            <h2 class="jeda__title">Asal biji</h2>
+            <p>Biji kopi pilihan dari petani lokal Sumatra dengan profil sangrai medium-dark untuk karakter rasa yang pekat dan seimbang.</p>
+          </div>
+          <div class="jeda__item">
+            <h2 class="jeda__title">Cara seduh</h2>
+            <p>Diekstraksi segar setiap hari menggunakan takaran presisi agar rasa manis dan pahit kopinya selalu konsisten.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap" aria-hidden="true">
+      <div class="divider">
+        <svg viewBox="0 0 24 24" width="16" height="16" focusable="false">
+          <path d="M12 0 L14.6 9.4 L24 12 L14.6 14.6 L12 24 L9.4 14.6 L0 12 L9.4 9.4 Z" fill="currentColor"/>
+        </svg>
+      </div>
+    </div>
+
+    <section class="lokasi" id="lokasi" aria-labelledby="lokasi-judul">
+      <div class="wrap lokasi__grid">
+        <div class="lokasi__panel">
+          <p class="eyebrow">Lokasi &amp; jam buka</p>
+          <h2 id="lokasi-judul">Mampir ke kedai</h2>
+
+          <dl class="lokasi__info">
+            <div>
+              <dt>Alamat</dt>
+              <dd>Laundry Teh Indah, Dusun II Pasar Panigoran,<br>
+                  Desa Pulo Jantan, Kecamatan Na IX - X,<br>
+                  Kabupaten Labuhanbatu Utara</dd>
+            </div>
+            <div>
+              <dt>Jam buka</dt>
+              <dd>Setiap Saat</dd>
+            </div>
+            <div>
+              <dt>WhatsApp pemesanan</dt>
+              <dd><a href="https://wa.me/6283187580528?text=Halo%20Coffee%20Kirana%2C%20saya%20mau%20pesan.%20Jumlah%3A%20">0831-8758-0528</a></dd>
+            </div>
+          </dl>
+
+          <!-- F-05: koordinat diambil dari embed Google Maps yang diberikan pemilik. -->
+          <a class="btn btn--gold"
+             href="https://www.google.com/maps/search/?api=1&amp;query=2.2851116278012324,99.76987464715509"
+             target="_blank" rel="noopener">
+            Buka rute
+            <svg class="btn__arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+              <path d="M2.5 8h10M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="lokasi__map">
+          <!-- F-04: iframe Google Maps dari pemilik, dimuat lazy. -->
+          <iframe
+            title="Peta lokasi Coffee Kirana"
+            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d249.16534847531545!2d99.76987464715509!3d2.2851116278012324!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sid!2sid!4v1798598014358!5m2!1sid!2sid"
+            width="600" height="450" style="border:0;"
+            allowfullscreen loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <!-- Latar krem dipertahankan di latar gelap sampai ada versi logo terang dari desainer. -->
+        <span class="footer__plate">
+          <img class="footer__emblem" src="assets/logo-emblem.jpg" width="262" height="320" alt="">
+          <img class="footer__wordmark" src="assets/logo-wordmark.jpg" width="600" height="77" alt="Coffee Kirana">
+        </span>
+        <p>Coffee Kirana siap nemenin dari tegukan pertama.</p>
+      </div>
+
+      <div class="footer__contact">
+        <p class="footer__label">Pemesanan</p>
+        <p><a href="https://wa.me/6283187580528?text=Halo%20Coffee%20Kirana%2C%20saya%20mau%20pesan.%20Jumlah%3A%20">WhatsApp 0831-8758-0528</a></p>
+        <p class="footer__label">Media sosial</p>
+        <p><a href="https://www.instagram.com/muhanmad_albi23?gwpx=bmF6aWozMnh2cTQx" target="_blank" rel="noopener noreferrer">Instagram @muhanmad_albi23</a></p>
+      </div>
+    </div>
+
+    <div class="wrap footer__bottom">
+      <p>&copy; 2026 Coffee Kirana</p>
+    </div>
+  </footer>
+
+  <!-- F-01: tombol pesan menempel di bawah layar pada ponsel, tanpa menutupi konten. -->
+  <a class="sticky-order"
+     href="https://wa.me/6283187580528?text=Halo%20Coffee%20Kirana%2C%20saya%20mau%20pesan.%20Jumlah%3A%20">Pesan via WhatsApp</a>
+</body>
+</html>
