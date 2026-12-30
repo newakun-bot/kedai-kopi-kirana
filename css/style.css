@@ -505,6 +505,22 @@ a {
   animation: putar 40s linear infinite;
 }
 
+.mobile-menu {
+  display: none;
+}
+
+@keyframes menu-turun {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 @keyframes apung {
   from {
     transform: translateY(0);
@@ -932,11 +948,14 @@ a {
     padding-block-end: calc(4.5rem + env(safe-area-inset-bottom, 0px));
   }
 
+  /* Header ponsel satu baris: logo di kiri, tombol menu bulat di kanan.
+     Tautan navigasi & tombol pesan header pindah ke panel menu; CTA utama
+     sudah tersedia pada tombol menempel di bawah layar. */
   .site-header__inner {
-    flex-wrap: wrap;
-    gap: 0 0.75rem;
-    min-height: 0;
-    padding-block-start: 0.5rem;
+    flex-wrap: nowrap;
+    gap: 0.75rem;
+    min-height: 4rem;
+    padding-block: 0.35rem;
   }
 
   .brand {
@@ -951,27 +970,134 @@ a {
     width: 6.75rem;
   }
 
-  .site-nav {
-    order: 3;
-    flex-basis: 100%;
-    gap: 1.5rem;
-    margin-block-start: 0.25rem;
-    margin-inline-start: 0;
-    border-block-start: 1px solid var(--garis);
-  }
-
-  .site-nav a {
-    font-size: 0.9375rem;
-  }
-
+  .site-nav,
   .site-header .btn {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: block;
     margin-inline-start: auto;
+  }
+
+  .mobile-menu__toggle {
+    display: grid;
+    place-content: center;
+    inline-size: 44px;
+    block-size: 44px;
+    border: 1px solid color-mix(in srgb, var(--hijau) 32%, transparent);
+    border-radius: 50%;
+    cursor: pointer;
+    list-style: none;
+    transition: background-color 160ms ease, border-color 160ms ease;
+    -webkit-tap-highlight-color: transparent;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &:hover {
+      border-color: var(--hijau);
+      background: color-mix(in srgb, var(--hijau) 7%, transparent);
+    }
+
+    &:focus-visible {
+      border-radius: 50%;
+    }
+  }
+
+  .mobile-menu__bars {
+    display: grid;
+    gap: 5px;
+  }
+
+  .mobile-menu__bars span {
+    display: block;
+    inline-size: 18px;
+    block-size: 1.5px;
+    background: var(--hijau);
+    transition: transform 180ms ease;
+  }
+
+  .mobile-menu[open] .mobile-menu__bars span:first-child {
+    transform: translateY(3.25px) rotate(45deg);
+  }
+
+  .mobile-menu[open] .mobile-menu__bars span:last-child {
+    transform: translateY(-3.25px) rotate(-45deg);
+  }
+
+  .mobile-menu__panel {
+    position: absolute;
+    inset-block-start: 100%;
+    inset-inline: 0;
+    padding: 0.25rem var(--gutter) 1.5rem;
+    background: var(--krem);
+    border-block-end: 1px solid var(--garis);
+    box-shadow: 0 28px 36px -26px rgb(23 17 13 / 0.4);
+  }
+
+  .mobile-menu[open] .mobile-menu__panel {
+    animation: menu-turun 200ms ease-out both;
+  }
+
+  .mobile-menu__nav {
+    display: grid;
+  }
+
+  .mobile-menu__nav a {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    min-height: 3.75rem;
+    border-block-start: 1px solid var(--garis);
+    color: var(--hijau);
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 1.3rem + 1vw, 1.85rem);
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    transition: color 160ms ease;
+  }
+
+  .mobile-menu__nav a:first-child {
+    border-block-start: 0;
+  }
+
+  .mobile-menu__nav a:hover {
+    color: var(--cokelat);
+  }
+
+  .mobile-menu__num {
+    color: color-mix(in srgb, var(--hijau) 68%, var(--krem));
+    font-family: var(--font-body);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+  }
+
+  .mobile-menu__arrow {
+    flex: none;
+    margin-inline-start: auto;
+    transition: transform 160ms ease;
+  }
+
+  .mobile-menu__nav a:hover .mobile-menu__arrow {
+    transform: translateX(4px);
+  }
+
+  .mobile-menu__note {
+    margin-block-start: 0.9rem;
+    color: color-mix(in srgb, var(--hijau) 78%, var(--krem));
+    font-family: var(--font-display);
+    font-size: 0.98rem;
+    font-style: italic;
   }
 
   .hero,
   .kopi,
   .lokasi {
-    scroll-margin-top: 7.5rem;
+    scroll-margin-top: 5rem;
   }
 
   .hero__spark {
@@ -1020,12 +1146,17 @@ a {
 
   .btn,
   .btn__arrow,
-  .site-nav a::after {
+  .site-nav a::after,
+  .mobile-menu__toggle,
+  .mobile-menu__bars span,
+  .mobile-menu__nav a,
+  .mobile-menu__arrow {
     transition: none;
   }
 
   .kopi__cup,
-  .kopi__badge svg {
+  .kopi__badge svg,
+  .mobile-menu[open] .mobile-menu__panel {
     animation: none;
   }
 }
